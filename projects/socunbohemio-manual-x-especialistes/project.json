@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/project.json",
+  "title": "Manual per a Especialistes",
+  "date": "2026-11-06",
+  "client": "Socunbohemio",
+  "tags": ["dc", "vs"],
+  "subheader": {
+    "en": "Creative direction",
+    "es": "Dirección creativa",
+    "ca": "Direcció creativa"
+  },
+  "text": {
+    "en": [
+      "Creative direction for the album 'Manual per a Especialistes' by the Catalan band Socunbohemio, with Mònica Fornells. Concept development, direction of graphic design and visual content, creation of visualizers and direction of the live performance staging."
+    ],
+    "es": [
+      "Dirección creativa para el disco 'Manual para Especialistas' del grupo catalán Socunbohemio, con Mònica Fornells. Desarrollo de concepto, dirección del diseño gráfico y contenidos visuales, creación de visualizers y dirección de la puesta en escena del directo."
+    ],
+    "ca": [
+      "Direcció creativa per al disc 'Manual per a Especialistes' del grup català Socunbohemio, amb Mònica Fornells. Desenvolupament de concepte, direcció del disseny gràfic i continguts visuals, creació de visualizers i direcció de la posada en escena del directe."
+    ]
+  },
+  "credits": [
+    {"role": "creative direction", "name": "oriol colomer @oriolonbass & mònica fornells @_monicafornells"},
+    {"role": "graphic design", "name": "martí lladó @marti.llado"},
+    {"role": "photography", "name": "nora cascante @noracascante"},
+    {"role": "music", "name": "socunbohemio @socunbohemio"}
+  ],
+  "cover": ["1"]
+}
