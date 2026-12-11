@@ -1,29 +1,30 @@
 {
   "$schema": "../../schema/project.json",
-  "title": "Manual per a Especialistes",
+  "title": "Manual per a Especialistes - Socunbohemio @ MMVV 2026",
   "date": "2026-11-06",
   "client": "Socunbohemio",
   "tags": ["dc", "vs"],
   "subheader": {
-    "en": "Creative direction",
-    "es": "Dirección creativa",
-    "ca": "Direcció creativa"
+    "en": "Lighting design & live video production",
+    "es": "Diseño de iluminación y realización de video en directo",
+    "ca": "Disseny d'il·luminació i realització de vídeo en directe"
   },
   "text": {
     "en": [
-      "Creative direction for the album 'Manual per a Especialistes' by the Catalan band Socunbohemio, with Mònica Fornells. Concept development, direction of graphic design and visual content, creation of visualizers and direction of the live performance staging."
+      "Lighting design and live video production for Socunbohemio's album 'Manual per a Especialistes' tour, debuted at Mercat de Música Viva de Vic 2026."
     ],
     "es": [
-      "Dirección creativa para el disco 'Manual para Especialistas' del grupo catalán Socunbohemio, con Mònica Fornells. Desarrollo de concepto, dirección del diseño gráfico y contenidos visuales, creación de visualizers y dirección de la puesta en escena del directo."
+      "Diseño de iluminación y realización de video en directo para la gira del disco 'Manual per a Especialistes' de Socunbohemio, estrenada en el Mercat de Música Viva de Vic 2026."
     ],
     "ca": [
-      "Direcció creativa per al disc 'Manual per a Especialistes' del grup català Socunbohemio, amb Mònica Fornells. Desenvolupament de concepte, direcció del disseny gràfic i continguts visuals, creació de visualizers i direcció de la posada en escena del directe."
+      "Disseny d'il·luminació i realització de vídeo en directe per a la gira del disc 'Manual per a Especialistes' de Socunbohemio, estrenat al Mercat de Música Viva de Vic 2026."
     ]
   },
   "credits": [
     {"role": "creative direction", "name": "oriol colomer @oriolonbass & mònica fornells @_monicafornells"},
-    {"role": "graphic design", "name": "martí lladó @marti.llado"},
-    {"role": "photography", "name": "nora cascante @noracascante"},
+    {"role": "lighting design & operation", "name": "oriol colomer @oriolonbass"},
+    {"role": "live video production", "name": "oriol colomer @oriolonbass & macari de golferichs @macaridegolferichs"},
+    {"role": "camera operator", "name": "macari de golferichs @macaridegolferichs"},
     {"role": "music", "name": "socunbohemio @socunbohemio"}
   ],
   "cover": ["1"]
