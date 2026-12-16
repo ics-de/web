@@ -1,30 +1,28 @@
 {
   "$schema": "../../schema/project.json",
-  "title": "Manual per a Especialistes - Socunbohemio @ MMVV 2026",
+  "title": "Manual per a Especialistes - Socunbohemio",
   "date": "2026-11-06",
   "client": "Socunbohemio",
   "tags": ["dc", "vs"],
   "subheader": {
-    "en": "Lighting design & live video production",
-    "es": "Diseño de iluminación y realización de video en directo",
-    "ca": "Disseny d'il·luminació i realització de vídeo en directe"
+    "en": "Creative direction & visualizers",
+    "es": "Dirección creativa y visualizadores",
+    "ca": "Direcció creativa i visualitzadors"
   },
   "text": {
     "en": [
-      "Lighting design and live video production for Socunbohemio's album 'Manual per a Especialistes' tour, debuted at Mercat de Música Viva de Vic 2026."
+      "Creative direction with Mònica Fornells for Socunbohemio's album 'Manual per a Especialistes'. Visualizer of the cover art for the band's single 'Què serà de mi?', designed by Martí Lladó."
     ],
     "es": [
-      "Diseño de iluminación y realización de video en directo para la gira del disco 'Manual per a Especialistes' de Socunbohemio, estrenada en el Mercat de Música Viva de Vic 2026."
+      "Dirección creativa con Mònica Fornells para el álbum 'Manual per a Especialistes' de Socunbohemio. Visualizer de la portada del single 'Què serà de mi?', diseñada por Martí Lladó."
     ],
     "ca": [
-      "Disseny d'il·luminació i realització de vídeo en directe per a la gira del disc 'Manual per a Especialistes' de Socunbohemio, estrenat al Mercat de Música Viva de Vic 2026."
+      "Direcció creativa amb Mònica Fornells per a l'àlbum 'Manual per a Especialistes' de Socunbohemio. Visualizer de la portada del single 'Què serà de mi?', dissenyada per Martí Lladó."
     ]
   },
   "credits": [
     {"role": "creative direction", "name": "oriol colomer @oriolonbass & mònica fornells @_monicafornells"},
-    {"role": "lighting design & operation", "name": "oriol colomer @oriolonbass"},
-    {"role": "live video production", "name": "oriol colomer @oriolonbass & macari de golferichs @macaridegolferichs"},
-    {"role": "camera operator", "name": "macari de golferichs @macaridegolferichs"},
+    {"role": "graphic design", "name": "martí lladó @marti.llado"},
     {"role": "music", "name": "socunbohemio @socunbohemio"}
   ],
   "cover": ["1"]
