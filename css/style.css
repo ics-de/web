@@ -264,10 +264,10 @@ html.wingdings .langs, html.wingdings .langs *{ font-family: Helvetica, 'Helveti
   font-size: clamp(17px, 1.55vw, 24px); letter-spacing:.005em;
 }
 
-/* Salida: la portada se funde. Sin zoom: el tunel, al otro lado, llega
-   destapandose (la transicion de la casa: js/welcome.js la deja apuntada),
-   asi que se lee como un solo corte suave. */
-body.entrando .landing{
+/* Salida: la portada se funde, con el fondo de puntos. Sin zoom: el
+   tunel, al otro lado, llega destapandose (la transicion de la casa:
+   js/welcome.js la deja apuntada), asi que se lee como un solo corte suave. */
+body.entrando :is(.landing, .dots){
   opacity:0;
   transition: opacity var(--fundido) ease;
 }

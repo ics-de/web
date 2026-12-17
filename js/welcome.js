@@ -85,11 +85,19 @@ if (ojo && destino) {
     if (yendo || otroControl(e)) return;
     yendo = true;
     if (seco) { location.href = destino; return; }
-    document.body.classList.add('entrando');          // la portada se funde
+    document.body.classList.add('entrando');          // la portada y el fondo se funden
     // work llega tapada y se destapa, como al ir de una pagina a otra (js/transicion.js)
     try { sessionStorage.setItem('transicion', '{}'); } catch {}
     setTimeout(() => { location.href = destino; }, ms('--fundido'));
   }
+
+  // Con atras, el navegador puede devolver la portada tal cual se quedo al
+  // irse: fundida. Se deja como al llegar.
+  addEventListener('pageshow', e => {
+    if (!e.persisted) return;
+    yendo = false;
+    document.body.classList.remove('entrando');
+  });
 
   // solo el boton principal y sin teclas: el derecho abre el menu del
   // enlace y cmd/ctrl/shift lo abren aparte, sin irse de aqui
